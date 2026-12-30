@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kantin's Catalogue
+Comment=Katalog media lokal
+Exec=kantins-catalogue
+Icon=kantins-catalogue
+Terminal=false
+Categories=Utility;FileTools;
